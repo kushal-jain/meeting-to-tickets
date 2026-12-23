@@ -1,0 +1,63 @@
+{
+  "meeting": {"title": "Checkout sync", "date": "2027-01-06"},
+  "tickets": [
+    {
+      "title": "Accept coupon codes with trailing spaces",
+      "type": "Bug",
+      "status": "agreed",
+      "description": "Coupon codes fail at checkout for about 8% of orders because a trailing space makes the code invalid.",
+      "owner": {"name": "Arjun", "line": 6},
+      "due": {"date": "2027-01-08", "line": 6, "said": "by Friday"},
+      "priority": {"level": "High", "line": 4, "said": "urgent"},
+      "acceptance": [
+        {"text": "A code with a trailing space is accepted", "line": 5},
+        {"text": "Codes in lower case are accepted", "line": 7},
+        {"text": "An automated test covers the fix", "line": 6},
+        {"text": "Leading spaces are ignored too", "suggested": true}
+      ],
+      "evidence": [
+        {"line": 4, "quote": "Coupon codes fail at checkout for about 8% of orders"},
+        {"line": 5, "quote": "The code is rejected when it has a trailing space"},
+        {"line": 6, "quote": "I'll fix that and add a test by Friday"}
+      ]
+    },
+    {
+      "title": "Show the bank's failure reason in the admin page",
+      "type": "Story",
+      "status": "agreed",
+      "description": "Support cannot see why a payment failed.",
+      "owner": {"name": "Sam", "line": 9},
+      "due": null,
+      "priority": null,
+      "acceptance": [
+        {"text": "The admin page shows the bank's reason for a failed payment", "line": 8}
+      ],
+      "evidence": [
+        {"line": 8, "quote": "We need to show the bank's reason in the admin page"},
+        {"line": 9, "quote": "I can take that one"}
+      ]
+    },
+    {
+      "title": "Let customers retry a payment without refilling the form",
+      "type": "Story",
+      "status": "proposed",
+      "description": "Raised as an idea. The team chose not to commit to it now.",
+      "owner": null,
+      "due": null,
+      "priority": null,
+      "acceptance": [],
+      "evidence": [
+        {"line": 10, "quote": "let customers retry without filling the form again"},
+        {"line": 11, "quote": "let's not commit to it now"}
+      ]
+    }
+  ],
+  "decisions": [
+    {"text": "Launch on 20 January", "evidence": [{"line": 15, "quote": "We decided to launch on 20 January"}]}
+  ],
+  "questions": [
+    {"text": "Do we keep the old checkout page after the launch? Priya will ask the business team.",
+     "evidence": [{"line": 12, "quote": "Are we keeping the old checkout page"}, {"line": 13, "quote": "Let me ask the business team"}]}
+  ],
+  "ignored": []
+}

@@ -1,0 +1,7 @@
+{
+  "name": "meeting-to-tickets",
+  "description": "Turn meeting notes into Jira or GitHub tickets, and block any ticket the notes do not support.",
+  "version": "0.1.0",
+  "author": { "name": "Kushal" },
+  "license": "MIT"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "meeting-to-tickets",
+  "owner": { "name": "Kushal" },
+  "description": "Meeting notes to checked tickets.",
+  "plugins": [
+    { "name": "meeting-to-tickets", "source": "./", "description": "Tickets that cite the line of the notes they came from." }
+  ]
+}

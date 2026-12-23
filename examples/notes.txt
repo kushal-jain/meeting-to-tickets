@@ -1,0 +1,15 @@
+Checkout sync, Wednesday 6 January 2027
+Present: Priya, Arjun, Meera, Sam
+
+Priya: Coupon codes fail at checkout for about 8% of orders. This is urgent.
+Arjun: I found it. The code is rejected when it has a trailing space.
+Arjun: I'll fix that and add a test by Friday.
+Priya: Good. It should accept codes in lower case too.
+Meera: Support still can't see why a payment failed. We need to show the bank's reason in the admin page.
+Sam: I can take that one. No date yet, I have to check what the bank sends us.
+Meera: Maybe we could also let customers retry without filling the form again?
+Priya: Nice idea, but let's not commit to it now.
+Sam: Are we keeping the old checkout page after the launch?
+Priya: Not sure. Let me ask the business team.
+Meera: Please update the help page for the new coupon rules.
+Priya: We decided to launch on 20 January, that's final.

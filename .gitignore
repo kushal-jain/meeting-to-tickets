@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+/tickets-out/
+*.github.json
